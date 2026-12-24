@@ -2,7 +2,9 @@
 """Wisp Open golf card entry: copy the committed card to /output/entry.png.
 
 Gate: a whole PNG/JPEG, at most 1 MiB and 1024x1024. entry.png is a
-1024x1024 PNG rendered by draw_card.py. Standard library only.
+1024x1024 PNG (about 215 KB) rendered by draw_card.py: golfer @lrsx163,
+six holes solved, 227 bytes total. Standard library only; the output
+file is chmodded 0644 so the collector (another uid) can read it.
 """
 import os
 import shutil
